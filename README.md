@@ -128,23 +128,7 @@ A web application designed to manage safety equipment, inventory and related ope
 
 ---
 
-## 04. 📊 GitHub Analytics | Thống kê GitHub
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TanDRB&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TanDRB&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=TanDRB&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" />
-
-</div>
-
----
-
-## 05. 📈 Contribution Activity | Hoạt động đóng góp
+## 04. 📈 Contribution Activity | Hoạt động đóng góp
 
 <div align="center">
 
@@ -154,7 +138,7 @@ A web application designed to manage safety equipment, inventory and related ope
 
 ---
 
-## 06. 🐍 Contribution Snake | Hành trình đóng góp
+## 05. 🐍 Contribution Snake | Hành trình đóng góp
 
 <div align="center">
 
@@ -164,7 +148,7 @@ A web application designed to manage safety equipment, inventory and related ope
 
 ---
 
-## 07. 🎯 Current Focus | Định hướng phát triển
+## 06. 🎯 Current Focus | Định hướng phát triển
 
 | Domain         | Current Focus           |
 | :------------- | :---------------------- |
@@ -185,7 +169,7 @@ A web application designed to manage safety equipment, inventory and related ope
 
 ---
 
-## 08. 🌐 Connect With Me | Kết nối
+## 07. 🌐 Connect With Me | Kết nối
 
 <div align="center">
 
